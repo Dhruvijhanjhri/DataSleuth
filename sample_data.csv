@@ -1,0 +1,44 @@
+customer_id,age,city,plan,monthly_spend,tenure_months,country,churn_score,churned
+C1001,34,New York,Premium,89.5,24,USA,0.1,No
+C1002,28,new york,Basic,35.0,12,USA,0.1,No
+C1003,45,Chicago,Premium,92.3,36,USA,0.1,No
+C1004,52,Chicago ,Standard,60.1,48,USA,0.1,No
+C1005,23,Boston,Basic,30.5,6,USA,0.9,Yes
+C1006,39,Boston,Standard,58.0,30,USA,0.1,No
+C1007,,Seattle,Premium,95.2,40,USA,0.1,No
+C1008,31,Seattle,Basic,32.8,10,USA,0.1,No
+C1009,47,NEW YORK,Standard,61.7,42,USA,0.1,No
+C1010,36,Austin,Premium,88.0,28,USA,0.1,No
+C1011,29,Austin,Basic,,8,USA,0.1,No
+C1012,41,Denver,Standard,59.4,33,USA,0.1,No
+C1013,55,Denver,Premium,97.1,60,USA,0.1,No
+C1014,26,Chicago,Basic,31.2,5,USA,0.9,Yes
+C1015,38,Boston,Standard,62.5,27,USA,0.1,No
+C1016,33,Seattle,Premium,90.4,22,USA,0.1,No
+C1017,120,Austin,Basic,34.1,9,USA,0.1,No
+C1018,44,Denver,Standard,57.9,38,USA,0.1,No
+C1019,50,New York,Premium,93.6,55,USA,0.1,No
+C1020,27,Chicago,Basic,33.3,7,USA,0.9,Yes
+C1021,35,Boston,Standard,,26,USA,0.1,No
+C1022,42,Seattle,Premium,91.8,45,USA,0.1,No
+C1023,30,Austin,Basic,29.9,11,USA,0.1,No
+C1024,48,Denver,Standard,60.8,41,USA,0.1,No
+C1025,37,New York,Premium,950.0,29,USA,0.1,No
+C1026,32,Chicago,Basic,34.7,13,USA,0.1,No
+C1027,46,Boston,Standard,63.2,44,USA,0.1,No
+C1028,40,Seattle,Premium,94.0,35,USA,0.1,No
+C1029,25,Austin,Basic,28.4,4,USA,0.9,Yes
+C1030,53,Denver,Standard,59.9,52,USA,0.1,No
+C1031,43,new york,Premium,96.5,47,USA,0.1,
+C1032,,Chicago,,36.0,14,USA,0.1,No
+C1033,49,Boston,Standard,61.0,39,USA,0.1,No
+C1034,34,Seattle,Premium,89.9,25,USA,0.1,No
+C1035,24,Austin,Basic,30.0,3,USA,0.9,Yes
+C1036,51,Denver,Standard,58.6,50,USA,0.1,No
+C1037,38,Chicago,Premium,92.0,31,USA,0.1,No
+C1038,29,Boston,Basic,31.9,9,USA,0.1,No
+C1039,45,Seattle,Standard,60.3,37,USA,0.1,No
+C1040,36,Austin,Premium,91.1,34,USA,0.1,No
+C1003,45,Chicago,Premium,92.3,36,USA,0.1,No
+C1012,41,Denver,Standard,59.4,33,USA,0.1,No
+C1030,53,Denver,Standard,59.9,52,USA,0.1,No
